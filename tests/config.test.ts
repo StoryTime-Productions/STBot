@@ -20,7 +20,7 @@ describe("loadConfig", () => {
       stToolsUrl: undefined,
       botApiSecret: undefined,
       chatCategoryId: "379790880787398677",
-      voiceCategoryIds: ["379789398734274563", "843558026799742996"],
+      voiceCategoryIds: ["379789398734274563", "1585083448199225454"],
       voiceExcludedChannelIds: [],
       wordleChannelId: undefined,
     });
